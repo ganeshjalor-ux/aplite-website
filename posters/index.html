@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>A-PLITE posters: all lights by category</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="description" content="All A-PLITE LED light posters by category. Open one full screen, zoom in, or share it on WhatsApp." />
+    <meta name="theme-color" content="#E3E2DA" />
+    <meta name="copyright" content="© 2026 APLite LED Lightings (A-PLITE), Andhra Pradesh. All rights reserved. 90306 93035" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <style>
+      :root { --page: #e3e2da; --card: #e7e4db; --lift: #f1efe8; --dark: #2e2e2e; --ink: #2a2a2a; --ink2: #5f5c55; --navy: #1a2a5e; --gold: #e8a020; }
+      * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
+      html { background: var(--page); scroll-padding-top: 130px; }
+      body { margin: 0; font: 16px/1.5 Inter, system-ui, sans-serif; color: var(--ink); background: var(--page); -webkit-tap-highlight-color: transparent; }
+      body.lock { overflow: hidden; }
+      button, input { font: inherit; color: inherit; }
+      button { border: 0; background: none; padding: 0; cursor: pointer; }
+      a { color: inherit; }
+      :focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+      img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+      .wrap { max-width: 1320px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left)) 0 max(16px, env(safe-area-inset-right)); }
+      .pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 99px; background: var(--lift); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
+      .pill.dark { background: var(--dark); color: #fff; }
+      .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: calc(12px + env(safe-area-inset-top)); }
+      .top img { display: block; height: 40px; width: auto; }
+      .top nav { display: flex; gap: 8px; }
+      @media (max-width: 480px) { .top { gap: 8px; } .top img { height: 34px; } .top nav { gap: 6px; } .top .pill { padding: 0 13px; font-size: 14px; } }
+      @media (max-width: 345px) { .top img { height: 27px; } }
+      h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; margin: 28px 0 6px; }
+      .lede { margin: 0; color: var(--ink2); max-width: 56ch; }
+      .bar { position: sticky; top: 0; z-index: 5; background: var(--page); padding: 14px 0 10px; margin-top: 12px; }
+      .find { display: flex; align-items: center; gap: 10px; background: var(--lift); border-radius: 99px; padding: 0 18px; height: 48px; max-width: 460px; }
+      .find input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; outline: none; font-size: 16px; }
+      .find input::placeholder { color: var(--ink2); }
+      .find:focus-within { outline: 3px solid var(--navy); outline-offset: 2px; }
+      .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 10px -16px 0; padding: 2px 16px; }
+      .chips::-webkit-scrollbar { display: none; }
+      .chips button { flex: none; min-height: 44px; padding: 0 16px; border-radius: 99px; background: var(--lift); font-size: 14px; font-weight: 500; }
+      .chips button span { color: var(--ink2); margin-left: 6px; }
+      .chips button[aria-pressed="true"] { background: var(--dark); color: #fff; }
+      .chips button[aria-pressed="true"] span { color: #d9d6cd; }
+      h2 { font-size: 20px; margin: 26px 0 12px; }
+      h2 span { color: var(--ink2); font-weight: 500; font-size: 15px; margin-left: 8px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 300px), 1fr)); gap: 12px; }
+      .grid button { text-align: left; background: var(--card); border-radius: 24px; padding: 8px 8px 12px; box-shadow: 0 6px 22px rgba(60, 55, 40, 0.07); display: flex; flex-direction: column; }
+      .grid img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; border-radius: 17px; background: #d5d2c8; }
+      .grid b { font-size: 14px; line-height: 1.3; font-weight: 600; padding: 10px 6px 0; }
+      @media (max-width: 420px) { .grid { gap: 10px; } .grid button { border-radius: 20px; } .grid img { border-radius: 13px; } .grid b { font-size: 13px; } }
+      @media (hover: hover) { .grid button { transition: transform 0.2s; } .grid button:hover { transform: translateY(-3px); } }
+      .none { padding: 48px 0; color: var(--ink2); }
+      footer { padding: 40px 0 calc(28px + env(safe-area-inset-bottom)); color: var(--ink2); font-size: 14px; }
+      footer a { display: inline-flex; align-items: center; min-height: 44px; }
+      /* full screen */
+      #view { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; background: var(--page); padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+      .vh { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; }
+      .vh div { min-width: 0; }
+      .vh b { display: block; font-size: 17px; line-height: 1.25; }
+      .vh small { color: var(--ink2); font-size: 14px; }
+      .rnd { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--lift); display: grid; place-items: center; }
+      #pan { position: relative; flex: 1; min-height: 0; overflow: hidden; touch-action: none; cursor: zoom-in; }
+      #pan.z { cursor: grab; }
+      #pan img { position: absolute; left: 50%; top: 50%; border-radius: 14px; transform-origin: 0 0; will-change: transform; background: #d5d2c8; }
+      #pan.z img { border-radius: 0; }
+      .vf { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 12px 14px 16px; }
+      .vf .wa { background: var(--navy); color: #fff; }
+      #msg { flex-basis: 100%; text-align: center; font-size: 14px; color: var(--ink2); }
+      .wm { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Ctext x='150' y='150' transform='rotate(-24 150 150)' font-family='Arial, sans-serif' font-weight='700' font-size='13' text-anchor='middle' fill='rgba(240,196,92,0.15)' stroke='rgba(0,0,0,0.08)' stroke-width='0.4'%3E90306 93035%3C/text%3E%3C/svg%3E") 0 0/300px 300px; }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a href="../index.html" aria-label="A-PLITE home"><img src="../img/logo-color.svg" alt="A-PLITE LED Lightings" /></a>
+        <nav aria-label="Site"><a class="pill" href="../index.html">Home</a><a class="pill dark" href="../showroom/index.html">3D Showroom</a></nav>
+      </header>
+      <h1>Posters</h1>
+      <p class="lede"><span id="total">All</span> posters of A-PLITE lights. Tap one to see it full screen or share it on WhatsApp.</p>
+      <div class="bar">
+        <label class="find"
+          ><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+          ><input id="q" type="search" placeholder="Search name or code" aria-label="Search posters by name or code" autocomplete="off" enterkeyhint="search"
+        /></label>
+        <div class="chips" id="chips" role="group" aria-label="Category"></div>
+      </div>
+      <main id="list" aria-live="polite"></main>
+      <footer>© 2026 APLite LED Lightings · All rights reserved · <a href="tel:+919030693035">90306 93035</a><br />Vijayawada · Andhra Pradesh</footer>
+    </div>
+    <div id="view" role="dialog" aria-modal="true" aria-labelledby="vt" hidden>
+      <div class="vh">
+        <div><b id="vt"></b><small id="vs"></small></div>
+        <button type="button" class="rnd" id="vx" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19" /></svg></button>
+      </div>
+      <div id="pan"><img id="vi" alt="" draggable="false" /></div>
+      <div class="vf">
+        <button type="button" class="rnd" id="vp" aria-label="Previous poster"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7" /></svg></button>
+        <button type="button" class="pill wa" id="vw">WhatsApp</button>
+        <a class="pill" id="vd">Details</a>
+        <button type="button" class="rnd" id="vn" aria-label="Next poster"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg></button>
+        <span id="msg" role="status" hidden></span>
+      </div>
+    </div>
+    <div class="wm" aria-hidden="true"></div>
+    <script>function z1b(a,b){a=a-0x17b;var c=z1a();var d=c[a];return d;}function z1a(){var aP=['8BPsCQG','querySelector','append','lineWidth','cats','2530614ZpLmRE','center','4CFMFhQ','drawImage','toLowerCase','nearest','pointerup','posters.json','translate(','className','round','pointermove','.webp\x20480w,\x20','fillStyle','replaceState','toggle','15230472eNyjGS','indexOf','https://wa.me/?text=','products.json','name','delete','lock','push','All\x20','700\x20','srcset','setPointerCapture','aria-pressed','sizes','opacity','async','4610vFfnAu','pointerType','A-PLITE\x20·\x20','size','shiftKey','add','pointerId','clientX','AbortError','pathname','.webp\x20960w','canShare','min','wheel','loading','exp','total','7886358tLzNcd','rgba(240,196,92,.26)','height','createElement','filter','10UcqYTJ','.jpg','149537CEbEGX','Tab','All','5573580KRwjdC','onclick','catch','strokeText','getElementById','../index.html#p=','\x20·\x20','json','scrollIntoView','textContent','width','style','fillText','pushState','setAttribute','restore','px\x20Arial,\x20sans-serif','classList','querySelectorAll','px,','list','length','px)\x20scale(','.bar','src','.webp','from','clientHeight','abs','translate','disabled','set','href','body','join','90306\x2093035','span','rgba(0,0,0,.16)','focus','image/jpeg','pids','\x20of\x20','hash','slice','IMG','removeAttribute','mhx','naturalWidth','17556mIYDOI','children','lazy','map','getBoundingClientRect','oninput','Escape','left','values','posters','open','view','onload','assign','(max-width:\x20700px)\x2046vw,\x20300px','title','hidden','back','rotate','type','1029950IAKYAK','keydown','ArrowLeft','decoding','alt','Sharing\x20did\x20not\x20open.\x20Please\x20try\x20again.','7QaiwKs','max','addEventListener','then','naturalHeight','share','call','pan','grid','get','opener','../media/posters/','msg','resize','clientY','keys','value','offsetHeight','none','ArrowRight','contextmenu','pid','replace','button','forEach','chips','hypot','key','No\x20poster\x20matches\x20this\x20search.\x20Try\x20a\x20code\x20such\x20as\x20PL-069.','mouse','popstate','timeStamp','activeElement','save','clientWidth','preventDefault'];z1a=function(){return aP;};return z1a();}(function(a,b){var a7=z1b,c=a();while(!![]){try{var d=parseInt(a7(0x1ff))/0x1*(-parseInt(a7(0x1fd))/0x2)+-parseInt(a7(0x1c7))/0x3+-parseInt(a7(0x1c9))/0x4*(-parseInt(a7(0x198))/0x5)+parseInt(a7(0x202))/0x6*(-parseInt(a7(0x19e))/0x7)+-parseInt(a7(0x1c2))/0x8*(-parseInt(a7(0x1f8))/0x9)+parseInt(a7(0x1e7))/0xa*(parseInt(a7(0x184))/0xb)+parseInt(a7(0x1d7))/0xc;if(d===b)break;else c['push'](c['shift']());}catch(e){c['push'](c['shift']());}}}(z1a,0x8a715),(function(){var a8=z1b,a=a8(0x1a9),b=function(X){var a9=a8;return document[a9(0x206)](X);},c=function(X,Y){var aa=a8,Z=document[aa(0x1fb)](X);if(Y)Z[aa(0x20b)]=Y;return Z;},d=[],e={},f={},g='',i=[],j=-0x1,k=![],l=null,m=function(X){var ab=a8;return X[ab(0x1cb)]()[ab(0x1b4)](/[^a-z0-9]+/g,'');};Promise['all']([fetch(a+a8(0x1ce))[a8(0x1a1)](function(X){if(!X['ok'])throw 0x0;return X['json']();}),fetch(a8(0x1da))[a8(0x1a1)](function(X){var ac=a8;return X[ac(0x209)]();})[a8(0x204)](function(){return{};})])[a8(0x1a1)](function(X){var ad=a8;d=X[0x0][ad(0x1c6)],f=X[0x1],d['forEach'](function(Z){var ae=ad;Z[ae(0x18d)][ae(0x1b6)](function(a0){var af=ae,a1=X[0x0]['posters'][a0],a2=(a1[af(0x17c)]||[])['map'](function(a3){return f[a3];})[af(0x1fc)](Boolean);e[a0]={'t':a1[af(0x193)],'c':Z,'pid':(a1[af(0x17c)]||[])[0x0],'n':a2[af(0x187)](function(a3){return a3['n'];})[af(0x224)](',\x20'),'s':m(a1['title']+Z['title']+a2['map'](function(a3){var ag=af;return a3['n']+(a1[ag(0x17c)][ag(0x217)]===0x1&&!/PL-/['test'](a1[ag(0x193)])?a3['c'][ag(0x224)]('\x20'):'');})[af(0x224)]('\x20'))};});});var Y=Object[ad(0x1ad)](e)['length'];b(ad(0x1f7))[ad(0x20b)]=ad(0x1df)+Y,n('',ad(0x201),Y),d[ad(0x1b6)](function(Z){var ah=ad;n(Z['key'],Z[ah(0x193)],Z[ah(0x18d)]['length']);}),o(),L();})[a8(0x204)](function(){var ai=a8;b(ai(0x216))['append'](Object['assign'](c('p','Posters\x20did\x20not\x20load.\x20Check\x20the\x20internet\x20and\x20open\x20the\x20page\x20again.'),{'className':ai(0x1b0)}));});function n(X,Y,Z){var aj=a8,a0=c('button',Y);a0[aj(0x197)]=aj(0x1b5),a0[aj(0x1c4)](c(aj(0x226),String(Z))),a0['setAttribute'](aj(0x1e3),X===g),a0[aj(0x203)]=function(){var ak=aj;g=X,[]['forEach'][ak(0x1a4)](b(ak(0x1b7))[ak(0x185)],function(a2){var al=ak;a2[al(0x210)](al(0x1e3),a2===a0);}),a0[ak(0x20a)]({'inline':'center','block':ak(0x1cc)}),o();var a1=b(ak(0x216))[ak(0x188)]()['top']+scrollY-document[ak(0x1c3)](ak(0x219))[ak(0x1af)];if(scrollY>a1)scrollTo(0x0,a1);},b(aj(0x1b7))['append'](a0);}function o(){var am=a8,X=m(b('q')[am(0x1ae)]),Y=b(am(0x216));Y[am(0x20b)]='',i=[],d[am(0x1b6)](function(Z){var an=am;if(g&&Z['key']!==g)return;var a0=Z[an(0x18d)][an(0x1fc)](function(a3){var ao=an;return!X||e[a3]['s'][ao(0x1d8)](X)>=0x0;});if(!a0[an(0x217)])return;var a1=c('h2',Z['title']),a2=c('div');a2[an(0x1d0)]=an(0x1a6),a1[an(0x1c4)](c('span',String(a0[an(0x217)]))),a0[an(0x1b6)](function(a3){var ap=an,a4=c('button'),a5=new Image(),a6=i[ap(0x1de)](a3)-0x1;a4[ap(0x197)]=ap(0x1b5),a4['dataset']['id']=a3,a5[ap(0x1f5)]=ap(0x186),a5[ap(0x19b)]=ap(0x1e6),a5[ap(0x20c)]=0x1e0,a5[ap(0x1fa)]=0x140,a5['alt']='',a5[ap(0x1e4)]=ap(0x192),a5[ap(0x1e1)]=a+'t/'+a3+ap(0x1d3)+a+'m/'+a3+ap(0x1f1),a5[ap(0x21a)]=a+'t/'+a3+ap(0x21b),a4[ap(0x1c4)](a5,c('b',e[a3]['t'])),a4[ap(0x203)]=function(){l=a4,G(a6,!![]);},a2['append'](a4);}),Y['append'](a1,a2);});if(!i[am(0x217)])Y[am(0x1c4)](Object[am(0x191)](c('p',am(0x1ba)),{'className':am(0x1b0)}));}var p;b('q')[a8(0x189)]=function(){clearTimeout(p),p=setTimeout(o,0x96);};var q=b('vi'),r=b(a8(0x1a5)),t=0x0,u=0x0,v=0x1,z=0x0,A=0x0,B='';function C(){var aq=a8,X=r[aq(0x1c0)],Y=r['clientHeight'];t=Math[aq(0x1f3)](X-0x10,Y*1.5,0x5dc),u=t/1.5,q[aq(0x20d)]['width']=t+'px',q[aq(0x20d)][aq(0x1fa)]=u+'px',v=0x1,z=A=0x0,D();}function D(){var ar=a8,X=Math[ar(0x19f)](0x0,(t*v-r[ar(0x1c0)])/0x2),Y=Math[ar(0x19f)](0x0,(u*v-r[ar(0x21d)])/0x2);v>0x1&&(z=Math[ar(0x19f)](-X,Math['min'](X,z)),A=Math[ar(0x19f)](-Y,Math[ar(0x1f3)](Y,A)));q['style']['transform']=ar(0x1cf)+(z-t*v/0x2)+ar(0x215)+(A-u*v/0x2)+ar(0x218)+v+')',r[ar(0x213)][ar(0x1d6)]('z',v>1.02);if(v>1.6)E('x');}function E(X){var as=a8,Y=i[j],Z=as(0x182);if(!Y||Z['indexOf'](X)<=Z[as(0x1d8)](B))return;B=X;var a0=new Image();a0[as(0x190)]=function(){var at=as;if(i[j]===Y&&B===X)q[at(0x21a)]=a0[at(0x21a)];},a0[as(0x21a)]=a+X+'/'+Y+as(0x21b);}function F(X,Y,Z){var au=a8,a0=r[au(0x188)](),a1=Y-a0[au(0x18b)]-a0[au(0x20c)]/0x2,a2=Z-a0['top']-a0[au(0x1fa)]/0x2,a3=Math['max'](0x1,Math[au(0x1f3)](0x6,v*X));z=a1-(a1-z)*a3/v,A=a2-(a2-A)*a3/v,v=a3;if(v===0x1)z=A=0x0;D();}function G(X,Y){var av=a8;j=X;var Z=i[X],a0=e[Z];b('vt')[av(0x20b)]=a0['t'],b('vs')[av(0x20b)]=a0['c'][av(0x193)]+av(0x208)+(X+0x1)+av(0x17d)+i['length'],q[av(0x19c)]='Poster:\x20'+a0['t']+(a0['n']?',\x20'+a0['n']:''),b('vd')['hidden']=!f[a0['pid']],b('vd')['href']=av(0x207)+a0[av(0x1b3)],b(av(0x1aa))[av(0x194)]=!![],b('vp')[av(0x220)]=X<0x1,b('vn')[av(0x220)]=X>=i[av(0x217)]-0x1,b('vp')[av(0x20d)][av(0x1e5)]=X<0x1?0.35:0x1,b('vn')[av(0x20d)]['opacity']=X>=i['length']-0x1?0.35:0x1;var a1=b(av(0x18f))['hidden'];b(av(0x18f))['hidden']=![],document[av(0x223)][av(0x213)][av(0x1ec)](av(0x1dd)),B='m',q[av(0x21a)]=a+'m/'+Z+av(0x21b),C(),E('h'),[X+0x1,X-0x1]['forEach'](function(a2){var aw=av;if(i[a2])new Image()[aw(0x21a)]=a+'m/'+i[a2]+aw(0x21b);});if(Y&&a1)history[av(0x20f)]({'v':0x1},'','#'+Z),k=!![];else history[av(0x1d5)](history['state'],'','#'+Z);if(a1)b('vx')[av(0x228)]({'preventScroll':!![]});}function H(){var ax=a8;if(b(ax(0x18f))['hidden'])return;b(ax(0x18f))[ax(0x194)]=!![],document[ax(0x223)][ax(0x213)]['remove'](ax(0x1dd)),q[ax(0x181)](ax(0x21a)),j=-0x1;if(l&&l['isConnected'])l[ax(0x228)]({'preventScroll':!![]});}function J(){var ay=a8;if(k)history[ay(0x195)]();else history[ay(0x1d5)](null,'',location[ay(0x1f0)]+location['search']),H();}function K(X){if(i[j+X])G(j+X);}function L(){var az=a8,X=decodeURIComponent(location[az(0x17e)][az(0x17f)](0x1));if(!e[X]){k=![],H();return;}i[az(0x1d8)](X)<0x0&&(g='',b('q')[az(0x1ae)]='',[]['forEach'][az(0x1a4)](b('chips')[az(0x185)],function(Y,Z){var aA=az;Y[aA(0x210)](aA(0x1e3),!Z);}),o());if(i[j]!==X)G(i[az(0x1d8)](X));}addEventListener(a8(0x1bc),L),b('vx')[a8(0x203)]=J,b('vp')[a8(0x203)]=function(){K(-0x1);},b('vn')['onclick']=function(){K(0x1);},addEventListener(a8(0x1ab),function(){if(j>=0x0)C();}),addEventListener(a8(0x199),function(X){var aB=a8;if(j<0x0)return;if(X[aB(0x1b9)]===aB(0x18a))J();else{if(X[aB(0x1b9)]===aB(0x19a))K(-0x1);else{if(X[aB(0x1b9)]===aB(0x1b1))K(0x1);else{if(X[aB(0x1b9)]===aB(0x200)){var Y=[][aB(0x1fc)][aB(0x1a4)](b('view')[aB(0x214)]('button,a'),function(a0){var aC=aB;return!a0[aC(0x194)]&&!a0[aC(0x220)];}),Z=Y[aB(0x1d8)](document[aB(0x1be)]);X[aB(0x1c1)](),Y[(Z+(X[aB(0x1eb)]?Y[aB(0x217)]-0x1:0x1)+Y[aB(0x217)])%Y[aB(0x217)]][aB(0x228)]();}}}}});var M=new Map(),N=0x0,O,Q,R,S,T=0x0;r[a8(0x1a0)]('pointerdown',function(X){var aD=a8;if(X[aD(0x1b5)])return;try{r[aD(0x1e2)](X[aD(0x1ed)]);}catch(Y){}M[aD(0x221)](X[aD(0x1ed)],[X[aD(0x1ee)],X[aD(0x1ac)]]);if(M['size']===0x1)O=X[aD(0x1ee)],Q=X['clientY'],R=X[aD(0x1bd)],S=![];else{S=!![],N=0x0;if(v===0x1)z=A=0x0;}}),r[a8(0x1a0)](a8(0x1d2),function(X){var aE=a8,Y=M[aE(0x1a7)](X[aE(0x1ed)]);if(!Y)return;var Z=X['clientX']-Y[0x0],a0=X['clientY']-Y[0x1];M[aE(0x221)](X[aE(0x1ed)],[X['clientX'],X[aE(0x1ac)]]);if(M[aE(0x1ea)]>0x1){var a1=Array[aE(0x21c)](M[aE(0x18c)]()),a2=Math[aE(0x1b8)](a1[0x0][0x0]-a1[0x1][0x0],a1[0x0][0x1]-a1[0x1][0x1]);N&&(F(a2/N,(a1[0x0][0x0]+a1[0x1][0x0])/0x2,(a1[0x0][0x1]+a1[0x1][0x1])/0x2),v>0x1&&(z+=Z/0x2,A+=a0/0x2,D()));N=a2;return;}if(Math['hypot'](X['clientX']-O,X[aE(0x1ac)]-Q)>0x8)S=!![];if(v>0x1)z+=Z,A+=a0,D();else S&&(z=X['clientX']-O,D());});function U(X){var aF=a8;if(!M[aF(0x1dc)](X[aF(0x1ed)])||M[aF(0x1ea)]){N=0x0;return;}N=0x0;if(v===0x1){var Y=X[aF(0x1ee)]-O,Z=Math[aF(0x21e)](Y)>Math[aF(0x1f3)](0x46,r[aF(0x1c0)]/0x5);z=0x0,D();if(X[aF(0x197)]===aF(0x1cd)&&Z&&S){K(Y<0x0?0x1:-0x1);return;}}if(X[aF(0x197)]===aF(0x1cd)&&!S&&X['timeStamp']-R<0x15e){if(X[aF(0x1e8)]===aF(0x1bb)||X[aF(0x1bd)]-T<0x140)F(v>0x1?0.01:2.6,X[aF(0x1ee)],X[aF(0x1ac)]),T=0x0;else T=X[aF(0x1bd)];}}r['addEventListener']('pointerup',U),r[a8(0x1a0)]('pointercancel',U),r[a8(0x1a0)](a8(0x1f4),function(X){var aG=a8;X[aG(0x1c1)](),F(Math[aG(0x1f6)](-X['deltaY']*0.002),X[aG(0x1ee)],X[aG(0x1ac)]);},{'passive':![]});function V(){var aH=a8,X=Math[aH(0x1f3)](0x1,0x640/q[aH(0x183)]),Y=document[aH(0x1fb)]('canvas'),Z=Y['getContext']('2d');Y['width']=Math[aH(0x1d1)](q[aH(0x183)]*X),Y[aH(0x1fa)]=Math[aH(0x1d1)](q[aH(0x1a2)]*X),Z[aH(0x1ca)](q,0x0,0x0,Y[aH(0x20c)],Y[aH(0x1fa)]),Z['font']=aH(0x1e0)+Math[aH(0x1d1)](Y[aH(0x20c)]/0x2e)+aH(0x212),Z['textAlign']=aH(0x1c8),Z[aH(0x1d4)]=aH(0x1f9),Z['strokeStyle']=aH(0x227),Z[aH(0x1c5)]=0x1;for(var a0=0x0;a0<0x3;a0++)for(var a1=0x0;a1<0x3;a1++){Z[aH(0x1bf)](),Z[aH(0x21f)](Y['width']*(a1+0.5)/0x3,Y[aH(0x1fa)]*(a0+0.5)/0x3),Z[aH(0x196)](-0.42),Z[aH(0x205)](aH(0x225),0x0,0x0),Z[aH(0x20e)](aH(0x225),0x0,0x0),Z[aH(0x211)]();}return new Promise(function(a2){Y['toBlob'](a2,'image/jpeg',0.9);});}function W(X){var aI=a8;b(aI(0x1aa))[aI(0x20b)]=X,b('msg')[aI(0x194)]=![];}b('vw')['onclick']=function(){var aJ=a8,X=i[j],Y=e[X],Z=new URL('#'+X,location[aJ(0x222)])['href'],a0=aJ(0x1e9)+Y['t']+'\x0a'+Z,a1=function(){var aK=aJ,a2=aK(0x1d9)+encodeURIComponent(a0),a3=window[aK(0x18e)](a2,'_blank');if(!a3)location[aK(0x222)]=a2;else a3[aK(0x1a8)]=null;};if(!navigator[aJ(0x1f2)]||!q['naturalWidth'])return a1();V()['then'](function(a2){var aL=aJ,a3=new File([a2],('APLITE\x20'+Y['t'])[aL(0x1b4)](/[^A-Za-z0-9]+/g,'_')+aL(0x1fe),{'type':aL(0x17b)}),a4={'files':[a3],'text':a0};if(!navigator[aL(0x1f2)](a4))return a1();return navigator[aL(0x1a3)](a4)[aL(0x204)](function(a5){var aM=aL;if(a5[aM(0x1db)]!==aM(0x1ef))a1();});})['catch'](function(){var aN=aJ;W(aN(0x19d));});},document[a8(0x1a0)](a8(0x1b2),function(X){var aO=a8;if(X['target']['tagName']===aO(0x180))X[aO(0x1c1)]();},!![]);}()));</script>
+  </body>
+</html>
