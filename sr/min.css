@@ -82,3 +82,18 @@ footer.gutter{display:block;padding-inline:max(16px,calc(50vw - 620px));border:0
 .pd-copy .btn{min-height:44px}.pd-table,.pd-table th{font-size:13px;font-weight:400}.pd-tablewrap{border:0;border-radius:0;background:none}.pd-table td,.pd-table th{padding:8px 16px 8px 0;border-bottom:1px solid #242220;background:none}.pd-table th{color:#a79f92}
 .pd-shots button{font-size:12px}.pdlg .small{font-size:13px;color:#a79f92}
 @media(max-width:700px){.pdlg{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border-radius:0}}
+
+#sv,#sv *{touch-action:pan-y}#sv .places,#sv .places *,#sv #sv-pth,#sv #sv-pth *,#sv .tw,#sv .tw *{touch-action:pan-x pan-y}.topbar,.topbar *{touch-action:pan-y}
+#sv.ride.full .stage{height:100vh;height:100lvh}
+#sv .bar .pill,#sv .places button,#sv .floor,#sv .chip,#sv .here,#sv.ride:not(.full) .rbar>button,#sv .seg button{position:relative;min-height:0;height:26px;font-size:12px!important;line-height:1;font-weight:400;padding:0 10px;gap:5px}
+#sv .bar .pill::after,#sv .places button::after,#sv .floor::after,#sv .chip::after,#sv .here::after,#sv .rbar>button::after,#sv .seg button::after{content:"";position:absolute;inset:-9px -3px}
+#sv.full .bar{gap:8px;top:max(9px,var(--sat,0px))}#sv .bar .scr{border-color:#dca860;color:#f0c98a}#sv .where{font-size:12px;padding:6px 11px}
+#sv .bar .pill,#sv .places button,#sv .chip,#sv .here{background:rgba(24,23,22,.78);border:1px solid rgba(255,255,255,.14)}#sv .bar .scr,#sv .here{border-color:#a87f43}
+#sv .places button[aria-pressed=true]{background:rgba(24,23,22,.9);color:#f0c98a;border-color:#dca860;font-weight:500}
+#sv.full .places{gap:6px;padding:9px 12px max(12px,var(--sab,0px))}
+#sv.full .chip,#sv.full .floor{position:absolute;bottom:calc(52px + var(--sab,0px))}#sv .floor{background:rgba(24,23,22,.9);color:#f0c98a;border:1px solid #dca860}#sv .chip{max-width:none;overflow:visible;white-space:nowrap}
+#sv.held:not(.full) .chip{display:flex;position:absolute;z-index:4;left:14px;bottom:26px;bottom:calc(100lvh - 100svh + 26px)}
+#sv.roll:not(.full) .here{position:absolute;border-radius:99px;align-items:center}
+#sv.ride:not(.full) .rbar{padding:max(5px,var(--sat,0px)) 6px 5px}#sv .seg{padding:2px;border-radius:9px}#sv .seg button{height:24px;border-radius:7px}#sv.ride:not(.full) .rbar>button svg{width:14px;height:14px}
+#sv #sv-skip{min-height:0}#sv.ride:not(.full) .zone{top:-30px;padding:4px 10px 5px 9px;font-size:13px}#sv .zone small{font-size:11px}
+#sv .tip{font-size:12px;padding:7px 12px;top:calc(48px + var(--sat,0px))}
