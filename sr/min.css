@@ -97,3 +97,8 @@ footer.gutter{display:block;padding-inline:max(16px,calc(50vw - 620px));border:0
 #sv.ride:not(.full) .rbar{padding:max(5px,var(--sat,0px)) 6px 5px}#sv .seg{padding:2px;border-radius:9px}#sv .seg button{height:24px;border-radius:7px}#sv.ride:not(.full) .rbar>button svg{width:14px;height:14px}
 #sv #sv-skip{min-height:0}#sv.ride:not(.full) .zone{top:-30px;padding:4px 10px 5px 9px;font-size:13px}#sv .zone small{font-size:11px}
 #sv .tip{font-size:12px;padding:7px 12px;top:calc(48px + var(--sat,0px))}
+
+#sv .zl{position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .25s}#sv .zl.on{opacity:1}#sv .pop.bye .zl{opacity:0}#sv .zl span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:18px;color:#ffecc9;text-shadow:0 0 3px #14100a,0 1px 2px #14100a,0 0 8px #14100a}
+#sv #sv-psz{position:absolute;right:112px;bottom:10px;min-height:0;background:rgba(16,16,15,.5);color:#fff;border:1px solid transparent;border-radius:99px;font-size:13px;font-weight:400;line-height:1;padding:6px 12px;pointer-events:auto}#sv #sv-psz[aria-pressed=true]{color:#f0c98a;border-color:#a87f43}#sv #sv-psz::after{content:"";position:absolute;inset:-9px -4px}#sv .pop.open #sv-psz{animation:svfd .4s .55s both}#sv .pop.bye #sv-psz{animation:none;opacity:0;transition:opacity .2s}
+
+#sv .see .mk{position:absolute;left:16px;top:16px;font-size:12px;line-height:1.2;color:#e2b26e;pointer-events:none;text-shadow:0 0 4px #14100a}#sv .see:not([data-p="3d"]) .mk{display:none}#sv .pop.bye .mk{opacity:0}
